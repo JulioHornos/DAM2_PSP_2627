@@ -6,6 +6,9 @@
 		<item key="SmartImportRootWizardPage.STORE_NESTED_PROJECTS" value="true"/>
 		<item key="SmartImportRootWizardPage.STORE_CONFIGURE_NATURES" value="true"/>
 		<list key="org.eclipse.ui.internal.wizards.datatransfer.SmartImportRootWizardPage.knownSources">
+			<item value="/home/julio/eclipse-workspace/WS_PSP_2627/UT2_4_2_Productor_Consumidor_3"/>
+			<item value="/home/julio/eclipse-workspace/WS_PSP_2627/UT2_4_2_Productor_Consumidor_2"/>
+			<item value="/home/julio/eclipse-workspace/WS_PSP_2627/UT2_4_2_Productor_Consumidor_1"/>
 			<item value="/home/julio/eclipse-workspace/WS_PSP_2627/UT2_4_1_EjemploLibro"/>
 			<item value="/home/julio/eclipse-workspace/WS_PSP_2627/UT2_3_Semaforo"/>
 			<item value="/home/julio/eclipse-workspace/WS_PSP_2627/UT2_2_3_PrioridadHilos"/>
@@ -44,5 +47,13 @@
 		<item key="DIALOG_WIDTH" value="525"/>
 		<item key="DIALOG_HEIGHT" value="594"/>
 		<item key="DIALOG_FONT_NAME" value="1|Ubuntu|10.0|0|GTK|1|"/>
+	</section>
+	<section name="ChooseWorkspaceDialogSettings">
+		<item key="DIALOG_X_ORIGIN" value="646"/>
+		<item key="DIALOG_Y_ORIGIN" value="318"/>
+	</section>
+	<section name="WORKBENCH_SETTINGS">
+		<list key="ENABLED_TRANSFERS">
+		</list>
 	</section>
 </section>

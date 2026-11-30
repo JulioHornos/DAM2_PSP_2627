@@ -9,20 +9,33 @@ public class Cola {
     	  while (!disponible) {
     	    try {
     	          wait();
+    	          System.out.println("Soy el hilo de "+tipo+" y Me han despertado");
     	    } catch (InterruptedException e) { }
     	  }
     	  //visualize valor
     	  if(tipo.equals("PARES")) {
     		  if (numero%2==0) {
-    	    	  disponible = false;
+    	    	  disponible = false;    	    	  
+    	    	  try {
+					Thread.sleep(10000);
+				} catch (InterruptedException e) {
+					// TODO Auto-generated catch block
+					e.printStackTrace();
+				}
     	    	  notifyAll();
     	    	  return numero;
     		  }else {
     			  return 0;
     		  }
     	  }else {
-    		  if (numero%2!=0) {
-    	    	  disponible = false;
+    		  if (numero%2!=0) {    	    	     	    	  
+    	    	  try {
+  					Thread.sleep(10000);
+  				} catch (InterruptedException e) {
+  					// TODO Auto-generated catch block
+  					e.printStackTrace();
+  				}
+    	    	  disponible = false; 
     	    	  notifyAll();
     	    	  return numero;
     		  }else {

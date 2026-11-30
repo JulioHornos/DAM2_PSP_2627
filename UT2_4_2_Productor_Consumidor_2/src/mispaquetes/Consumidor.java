@@ -16,7 +16,7 @@ public class Consumidor extends Thread {
             System.out.println("CONSUMIDOR = "+n+" -  Vuelta :"+i
                     + " => consume el número: " + valor);
             try {
-                sleep(1000);
+                sleep(10000);
             } catch (InterruptedException e) { }	
         }
     }

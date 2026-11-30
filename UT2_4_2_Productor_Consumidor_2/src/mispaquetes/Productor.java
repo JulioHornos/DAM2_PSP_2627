@@ -15,7 +15,7 @@ public class Productor extends Thread {
             System.out.println("PRODUCTOR = " + n + " - Vuelta :"+ i 
                     + " => Produce el número: " + i);
             try {
-                sleep(2000);
+                sleep(50);
             } catch (InterruptedException e) { }			
 			
         }

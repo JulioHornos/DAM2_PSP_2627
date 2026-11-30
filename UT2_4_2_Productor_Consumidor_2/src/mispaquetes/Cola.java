@@ -2,28 +2,31 @@ package mispaquetes;
 
 public class Cola {
     private int numero;
-    private boolean disponible = false;//inicialmente cola vacia
+    private boolean disponibleConsumidor = false;//inicialmente cola vacia
+    private boolean disponibleProductor = true;//inicialmente cola vacia
 
     public synchronized int get() {
-    	  while (!disponible) {
+    	  while (!disponibleConsumidor) { // !disponibleProductor
     	    try {
     	          wait();
     	    } catch (InterruptedException e) { }
     	  }
     	  //visualize valor
-    	  disponible = false;
+    	  disponibleConsumidor = false;
+    	  disponibleProductor = true;
     	  notify();
     	  return numero;
     	}
 
     public synchronized void put(int valor) {
-    	  while (disponible){
+    	  while (!disponibleProductor){ //!disponibleConsumidor
     	    try {
     	          wait();
     	    } catch (InterruptedException e) { }
     	  }
     	  numero = valor;
-    	  disponible = true;
+    	  disponibleProductor = false;
+    	  disponibleConsumidor = true;
     	  //visualiza valor
     	  notify();
     	}          

@@ -6,6 +6,7 @@
 		<item key="SmartImportRootWizardPage.STORE_NESTED_PROJECTS" value="true"/>
 		<item key="SmartImportRootWizardPage.STORE_CONFIGURE_NATURES" value="true"/>
 		<list key="org.eclipse.ui.internal.wizards.datatransfer.SmartImportRootWizardPage.knownSources">
+			<item value="/home/julio/eclipse-workspace/WS_PSP_2627/UT3_1_SocketTCPServer/src"/>
 			<item value="/home/julio/eclipse-workspace/WS_PSP_2627/UT2_4_2_Productor_Consumidor_3"/>
 			<item value="/home/julio/eclipse-workspace/WS_PSP_2627/UT2_4_2_Productor_Consumidor_2"/>
 			<item value="/home/julio/eclipse-workspace/WS_PSP_2627/UT2_4_2_Productor_Consumidor_1"/>
